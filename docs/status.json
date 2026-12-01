@@ -1,54 +1,10 @@
 {
-  "last_run": "2026-11-30T22:45:30+00:00",
+  "last_run": "2026-12-01T11:19:13+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": true,
-      "count": 6,
-      "jobs": [
-        {
-          "title": "Java Software Engineer",
-          "company": "Chubb",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/java-software-engineer-at-chubb-4487165061",
-          "new": true
-        },
-        {
-          "title": "Experienced Software Engineer Consultant @Thessaloniki",
-          "company": "Deloitte",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/experienced-software-engineer-consultant-%40thessaloniki-at-deloitte-4496328456",
-          "new": true
-        },
-        {
-          "title": "Junior IoT Developer @ Thessaloniki",
-          "company": "Deloitte",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/junior-iot-developer-%40-thessaloniki-at-deloitte-4486126718",
-          "new": false
-        },
-        {
-          "title": "Security DevOps Engineer",
-          "company": "INTERLIFE General Insurance Company",
-          "location": "Thérmi",
-          "url": "https://gr.linkedin.com/jobs/view/security-devops-engineer-at-interlife-general-insurance-company-4494515812",
-          "new": true
-        },
-        {
-          "title": "Associate, GRC Automation and Analytics Developer",
-          "company": "Pfizer",
-          "location": "Thessaloniki Metropolitan Area",
-          "url": "https://gr.linkedin.com/jobs/view/associate-grc-automation-and-analytics-developer-at-pfizer-4490381132",
-          "new": false
-        },
-        {
-          "title": "Senior Consultant in SAP Treasury @Thessaloniki",
-          "company": "Deloitte",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/senior-consultant-in-sap-treasury-%40thessaloniki-at-deloitte-4496363095",
-          "new": true
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "kariera": {
       "ok": false,
@@ -63,5 +19,5 @@
       "error": "HTTP 403 (probably blocked)"
     }
   },
-  "new": 4
+  "new": 0
 }
