@@ -1,10 +1,19 @@
 {
-  "last_run": "2026-12-18T03:59:31+00:00",
+  "last_run": "2026-12-18T10:21:20+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1,
+      "jobs": [
+        {
+          "title": "Senior Full Stack Developer @ Thessaloniki, Patra, Ioannina & Crete",
+          "company": "Deloitte",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/senior-full-stack-developer-%40-thessaloniki-patra-ioannina-crete-at-deloitte-4502416490",
+          "new": true
+        }
+      ]
     },
     "kariera": {
       "ok": false,
@@ -19,5 +28,5 @@
       "error": "HTTP 403 (probably blocked)"
     }
   },
-  "new": 0
+  "new": 1
 }
