@@ -1,40 +1,10 @@
 {
-  "last_run": "2026-12-20T05:00:03+00:00",
+  "last_run": "2026-12-20T10:36:51+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": true,
-      "count": 4,
-      "jobs": [
-        {
-          "title": "Java Software Engineer",
-          "company": "Chubb",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/java-software-engineer-at-chubb-4487165061",
-          "new": false
-        },
-        {
-          "title": "Junior SAP Consultant",
-          "company": "EY",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/junior-sap-consultant-at-ey-4460204305",
-          "new": false
-        },
-        {
-          "title": "Software Engineer in Test",
-          "company": "Chubb",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/software-engineer-in-test-at-chubb-4477072760",
-          "new": false
-        },
-        {
-          "title": "Associate Application Support Engineer - Java",
-          "company": "Chubb",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/associate-application-support-engineer-java-at-chubb-4463457259",
-          "new": false
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "kariera": {
       "ok": false,
