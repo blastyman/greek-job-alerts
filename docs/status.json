@@ -1,47 +1,10 @@
 {
-  "last_run": "2026-12-21T01:39:56+00:00",
+  "last_run": "2026-12-21T07:52:18+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": true,
-      "count": 5,
-      "jobs": [
-        {
-          "title": "Senior ServiceNow Developer @Thessaloniki",
-          "company": "Deloitte",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/senior-servicenow-developer-%40thessaloniki-at-deloitte-4471500255",
-          "new": false
-        },
-        {
-          "title": "SAP ABAP Developer (Senior-Lead)",
-          "company": "wherewework Jobs",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/sap-abap-developer-senior-lead-at-wherewework-jobs-4503610331",
-          "new": false
-        },
-        {
-          "title": "SAP ABAP Developer (Mid-Senior)",
-          "company": "wherewework Jobs",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/sap-abap-developer-mid-senior-at-wherewework-jobs-4503602597",
-          "new": false
-        },
-        {
-          "title": "Senior DevOps Engineer",
-          "company": "wherewework Jobs",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/senior-devops-engineer-at-wherewework-jobs-4503616072",
-          "new": false
-        },
-        {
-          "title": "Greek Mobile Recording Project",
-          "company": "DatoviaPlayHouse",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/greek-mobile-recording-project-at-datoviaplayhouse-4503617683",
-          "new": false
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "kariera": {
       "ok": false,
