@@ -1,10 +1,47 @@
 {
-  "last_run": "2026-12-24T09:19:36+00:00",
+  "last_run": "2026-12-24T16:39:35+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 5,
+      "jobs": [
+        {
+          "title": "SAP ABAP Developer (Mid-Senior)",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/sap-abap-developer-mid-senior-at-netcompany-4504206975",
+          "new": true
+        },
+        {
+          "title": "Senior Manager, Solutions Architect",
+          "company": "Pfizer",
+          "location": "Pylaia",
+          "url": "https://gr.linkedin.com/jobs/view/senior-manager-solutions-architect-at-pfizer-4500424428",
+          "new": true
+        },
+        {
+          "title": "SAP ABAP Developer (Senior-Lead)",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/sap-abap-developer-senior-lead-at-netcompany-4504225262",
+          "new": true
+        },
+        {
+          "title": "Senior Software Engineer in Test",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/senior-software-engineer-in-test-at-netcompany-4503896684",
+          "new": true
+        },
+        {
+          "title": "SAP Consultant (Mid-Senior)",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/sap-consultant-mid-senior-at-netcompany-4504212785",
+          "new": true
+        }
+      ]
     },
     "kariera": {
       "ok": false,
@@ -19,5 +56,5 @@
       "error": "HTTP 403 (probably blocked)"
     }
   },
-  "new": 0
+  "new": 5
 }
