@@ -1,10 +1,33 @@
 {
-  "last_run": "2026-12-25T08:04:51+00:00",
+  "last_run": "2026-12-25T15:40:15+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 3,
+      "jobs": [
+        {
+          "title": "SAP ABAP Developer (Mid-Senior)",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/sap-abap-developer-mid-senior-at-netcompany-4504206975",
+          "new": false
+        },
+        {
+          "title": "SAP ABAP Developer (Senior-Lead)",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/sap-abap-developer-senior-lead-at-netcompany-4504225262",
+          "new": false
+        },
+        {
+          "title": "SAP Consultant (Mid-Senior)",
+          "company": "Netcompany",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/sap-consultant-mid-senior-at-netcompany-4504212785",
+          "new": false
+        }
+      ]
     },
     "kariera": {
       "ok": false,
