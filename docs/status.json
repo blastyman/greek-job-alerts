@@ -1,11 +1,19 @@
 {
-  "last_run": "2026-12-26T13:42:55+00:00",
+  "last_run": "2026-12-26T18:24:40+00:00",
   "active": true,
   "sources": {
     "linkedin": {
       "ok": true,
-      "count": 0,
-      "jobs": []
+      "count": 1,
+      "jobs": [
+        {
+          "title": "Java Developer",
+          "company": "EY",
+          "location": "Thessaloniki",
+          "url": "https://gr.linkedin.com/jobs/view/java-developer-at-ey-4472541950",
+          "new": true
+        }
+      ]
     },
     "kariera": {
       "ok": false,
@@ -20,5 +28,5 @@
       "error": "HTTP 403 (probably blocked)"
     }
   },
-  "new": 0
+  "new": 1
 }
