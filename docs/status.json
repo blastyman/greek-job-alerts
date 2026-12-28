@@ -1,33 +1,10 @@
 {
-  "last_run": "2026-12-28T02:48:47+00:00",
+  "last_run": "2026-12-28T10:31:50+00:00",
   "active": true,
   "sources": {
     "linkedin": {
-      "ok": true,
-      "count": 3,
-      "jobs": [
-        {
-          "title": "Angular Software Engineer",
-          "company": "EY",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/angular-software-engineer-at-ey-4472551445",
-          "new": true
-        },
-        {
-          "title": "(Senior) Robotics Software Engineer (All genders)",
-          "company": "STARK",
-          "location": "Thessaloniki Metropolitan Area",
-          "url": "https://gr.linkedin.com/jobs/view/senior-robotics-software-engineer-all-genders-at-stark-4481387099",
-          "new": true
-        },
-        {
-          "title": "Senior Architect",
-          "company": "Philomela Renovations",
-          "location": "Thessaloniki",
-          "url": "https://gr.linkedin.com/jobs/view/senior-architect-at-philomela-renovations-4504744812",
-          "new": true
-        }
-      ]
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "kariera": {
       "ok": false,
@@ -42,5 +19,5 @@
       "error": "HTTP 403 (probably blocked)"
     }
   },
-  "new": 3
+  "new": 0
 }
